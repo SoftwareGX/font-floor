@@ -1,0 +1,12 @@
+{
+  "name": "font-floor",
+  "version": "0.1.0",
+  "description": "Measures the text a visitor really sees: too small, all caps, broken words, sideways scrolling.",
+  "type": "module",
+  "bin": { "font-floor": "src/cli.mjs" },
+  "files": ["src"],
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test test/*.test.mjs" },
+  "repository": { "type": "git", "url": "git+https://github.com/SoftwareGX/font-floor.git" },
+  "license": "MIT"
+}
